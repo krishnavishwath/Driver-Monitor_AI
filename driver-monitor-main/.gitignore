@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+models/*.task
+*.mp4
+*.jsonl
+models/*.tflite
+models/*.pt
+*.pt
+!samples/*.mp4
+!web/demo/*.mp4
+*.egg-info/
